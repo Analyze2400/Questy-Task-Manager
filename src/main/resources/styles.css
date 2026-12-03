@@ -1,0 +1,126 @@
+.root {
+    -fx-background-color: #3b2618;
+    -fx-font-family: "IM Fell English";
+    -fx-font-size: 13px;
+}
+
+.label {
+    -fx-text-fill: #f0e4d0;
+}
+
+/* Headers / section titles get the fantasy display font */
+.section-header {
+    -fx-font-family: "MedievalSharp";
+    -fx-text-fill: #d9b64f;
+    -fx-font-size: 15px;
+}
+
+/* Sticky note task cards */
+.sticky-note {
+    -fx-background-color: #c9a66b;
+    -fx-background-radius: 2;
+    -fx-border-color: #8a5a2e #8a5a2e #6b4423 #8a5a2e;
+    -fx-border-width: 1 1 3 1;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 6, 0, 2, 2);
+}
+
+.sticky-note-title {
+    -fx-font-family: "IM Fell English";
+    -fx-text-fill: #3b2618;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.sticky-note-detail {
+    -fx-font-family: "IM Fell English";
+    -fx-text-fill: #5c4426;
+    -fx-font-size: 10px;
+}
+
+.sticky-note-checkbox {
+    -fx-text-fill: #3b2618;
+    -fx-font-size: 10px;
+}
+
+/* Shelf / bounty panels — parchment-on-wood look */
+.reward-card, .bounty-card {
+    -fx-background-color: #ead9b3;
+    -fx-background-radius: 3;
+    -fx-border-color: #6b4423;
+    -fx-border-width: 1.5;
+    -fx-padding: 8;
+}
+
+/* Countertop book buttons */
+.book-button {
+    -fx-background-radius: 3;
+    -fx-text-fill: #f0e4d0;
+    -fx-font-family: "MedievalSharp";
+    -fx-font-size: 12px;
+    -fx-padding: 12 16;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 4, 0, 1, 1);
+}
+
+.book-button-task {
+    -fx-background-color: #6b4423;
+}
+
+.book-button-reward {
+    -fx-background-color: #8a5a2e;
+}
+
+.book-button-history {
+    -fx-background-color: #5c4a3a;
+}
+
+/* Clock — this is the "sign above the tavern door" */
+.clock-time {
+    -fx-font-family: "MedievalSharp";
+    -fx-text-fill: #d9b64f;
+    -fx-font-size: 30px;
+}
+
+.clock-date {
+    -fx-font-family: "IM Fell English";
+    -fx-text-fill: #a88a5c;
+    -fx-font-size: 12px;
+}
+
+/* Scroll panes transparent so wood background shows through */
+.scroll-pane, .scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Edit Icon */
+.edit-icon {
+    -fx-font-size: 14px;
+    -fx-text-fill: #3b2618;
+    -fx-cursor: hand;
+    -fx-background-color: rgba(240, 228, 208, 0.6);
+    -fx-background-radius: 10;
+    -fx-padding: 2 5;
+}
+
+/* Progress bars */
+.progress-bar .bar {
+    -fx-background-color: #b5651d;
+}
+
+.progress-bar .track {
+    -fx-background-color: #2a1a10;
+}
+
+/* Status bar */
+.status-currency {
+    -fx-font-family: "MedievalSharp";
+    -fx-text-fill: #d9b64f;
+    -fx-font-size: 16px;
+}
+
+.status-ingredient {
+    -fx-font-family: "IM Fell English";
+    -fx-text-fill: #f0e4d0;
+    -fx-font-size: 13px;
+}
